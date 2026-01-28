@@ -1,6 +1,6 @@
 import React from "react";
 
-const GeneratImages = () => {
+const GenerateImages = () => {
   return (
     <div>
       <h1>GeneratImages</h1>
@@ -8,4 +8,4 @@ const GeneratImages = () => {
   );
 };
 
-export default GeneratImages;
+export default GenerateImages;
